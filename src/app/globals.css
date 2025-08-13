@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-gray-900 text-gray-100;
+}
+
+.prose {
+  @apply text-gray-300;
+}
+
+.prose h1, .prose h2, .prose h3, .prose h4, .prose h5, .prose h6 {
+  @apply text-white;
+}
+
+.prose a {
+  @apply text-blue-400 hover:text-blue-500;
+}
+
+.prose strong {
+  @apply text-white;
+}
+
+.prose blockquote {
+  @apply border-l-4 border-gray-500 pl-4 text-gray-400;
+}
+
+.prose code {
+  @apply bg-gray-800 text-gray-300 p-1 rounded;
+}
+
+.prose pre {
+  @apply bg-gray-800 text-gray-300 p-4 rounded;
+}
